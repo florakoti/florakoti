@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Flora Koti
 
-<!--
-**florakoti/florakoti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Product Designer expanding into AI Product Building and Design Engineering, with 3 years of experience designing digital products from discovery to delivery.
 
-Here are some ideas to get you started:
+Currently, I work on a B2C product with 1.5M+ users, collaborating closely with Product and Engineering on product discovery, user flows, experimentation, design systems and new features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work usually moves through:
+
+Problem → Discovery → Hypothesis → Prototype → Validation → Build → Iterate
+
+I'm especially interested in bridging the gap between design and implementation. I've worked with SwiftUI, implemented parts of interfaces and design systems, and I'm increasingly using Generative AI to explore ideas, synthesize research, prototype solutions and accelerate product-building workflows.
+
+I also mentor multidisciplinary teams at the Apple Developer Academy, supporting squads through discovery, MVP definition, prioritization and usability validation.
+
+What I'm exploring now
+
+AI Product Building & AI-assisted workflows
+
+Design Engineering
+
+Design Systems → Code
+
+Product Discovery & experimentation
+
+Generative AI for research, prototyping and product development
+
+Accessible and scalable digital experiences

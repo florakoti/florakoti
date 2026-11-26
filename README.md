@@ -14,14 +14,4 @@ I also mentor multidisciplinary teams at the Apple Developer Academy, supporting
 
 What I'm exploring now
 
-AI Product Building & AI-assisted workflows
-
-Design Engineering
-
-Design Systems → Code
-
-Product Discovery & experimentation
-
-Generative AI for research, prototyping and product development
-
-Accessible and scalable digital experiences
+AI Product Building & AI-assisted workflows, Design Engineering, Design Systems → Code, Product Discovery & experimentation, Generative AI for research, prototyping and product development and Accessible and scalable digital experiences
